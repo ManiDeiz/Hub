@@ -20,7 +20,7 @@
 <p align="center">
   <a href="download/Mani%20Deiz%20-%20Hub.zip"><b>⬇&nbsp; DOWNLOAD THE HUB</b></a>
   &nbsp;·&nbsp;
-  <a href="https://manideiz.github.io/">manideiz.github.io</a>
+  <a href="https://manideiz.com/plugins/">manideiz.com/plugins</a>
 </p>
 
 ---
@@ -67,6 +67,10 @@ Touch **PREVIEW** to hear a kit. Touch **BUY**: scan the QR code with your phone
 or PayPal, by Lemon Squeezy). The Hub downloads the kit by itself into `MANI DEIZ Kits` at the root of your drive:
 a folder of WAVs, one folder per family. No camera? Go to [manideiz.github.io/buy](https://manideiz.github.io/buy/)
 and type the code shown on the MPC.
+
+## More free MPC plugins
+
+Every plugin the Hub installs, with screenshots, presets and the list of MPCs it runs on: **[manideiz.com/plugins](https://manideiz.com/plugins/)**.
 
 ## Found a bug?
 
